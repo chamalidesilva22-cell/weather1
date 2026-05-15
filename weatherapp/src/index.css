@@ -1,0 +1,13 @@
+
+.container{
+  padding: 50px;
+  text-align: center;
+}
+.form{
+  padding:50px;
+}
+input{
+  margin: 25px 10px;
+  padding: 4px;
+  border: 1px solid;
+}
